@@ -19,7 +19,7 @@
 
 1. Клонировать репозиторий:
    ```bash
-   git clone https://github.com/<твой-логин>/game-of-life-unity.git
+   git clone git@github.com:tonmalanin/GameOfLife.git
    ```
 2. Открыть проект в Unity 6000.2.8f1
 3. Открыть сцену Assets/Scenes/Main.unity
